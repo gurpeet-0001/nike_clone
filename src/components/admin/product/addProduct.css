@@ -1,0 +1,167 @@
+/* PAGE BACKGROUND */
+
+.product-page{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    /* background:linear-gradient(135deg,#eba85d,#dc901f); */
+    padding:30px;
+    font-family: "Poppins", sans-serif;
+}
+
+
+/* CARD */
+
+.product-card{
+    width:100%;
+    max-width:700px;
+    background:white;
+    padding:35px;
+    border-radius:14px;
+    box-shadow:0 10px 35px rgba(0,0,0,0.1);
+    animation:fadeIn .5s ease;
+}
+
+.product-card h2{
+    text-align:center;
+    margin-bottom:25px;
+    color:#333;
+    font-weight:600;
+}
+
+
+/* FORM */
+
+.product-card form{
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+}
+
+
+/* INPUTS */
+
+.product-card input,
+.product-card select,
+.product-card textarea{
+    padding:12px 14px;
+    border-radius:8px;
+    border:1px solid #dcdcdc;
+    font-size:14px;
+    transition:all .2s ease;
+    outline:none;
+}
+
+
+/* FOCUS EFFECT */
+
+.product-card input:focus,
+.product-card select:focus,
+.product-card textarea:focus{
+    border-color:#4f46e5;
+    box-shadow:0 0 0 2px rgba(79,70,229,0.1);
+}
+
+
+/* TEXTAREA */
+
+.product-card textarea{
+    min-height:90px;
+    resize:none;
+}
+
+
+/* FILE INPUT */
+
+.product-card input[type="file"]{
+    padding:8px;
+    border:1px dashed #aaa;
+    background:#fafafa;
+    cursor:pointer;
+}
+
+
+/* IMAGE PREVIEW */
+
+.preview-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-top:5px;
+}
+
+.preview-img{
+    width:90px;
+    height:90px;
+    object-fit:cover;
+    border-radius:8px;
+    border:1px solid #ddd;
+    box-shadow:0 3px 8px rgba(0,0,0,0.08);
+    transition:transform .2s ease;
+}
+
+.preview-img:hover{
+    transform:scale(1.05);
+}
+
+
+/* BUTTON */
+
+.product-card button{
+    margin-top:10px;
+    padding:13px;
+    border:none;
+    border-radius:8px;
+    background:linear-gradient(135deg,#4f46e5,#6366f1);
+    color:white;
+    font-size:15px;
+    font-weight:500;
+    cursor:pointer;
+    transition:all .25s ease;
+}
+
+.product-card button:hover{
+    transform:translateY(-1px);
+    box-shadow:0 8px 18px rgba(79,70,229,0.3);
+}
+
+
+/* MESSAGE */
+
+.msg{
+    margin-top:15px;
+    text-align:center;
+    font-weight:500;
+    color:#16a34a;
+}
+
+
+/* ANIMATION */
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(10px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:600px){
+
+.product-card{
+    padding:25px;
+}
+
+.preview-img{
+    width:70px;
+    height:70px;
+}
+
+}

@@ -1,0 +1,52 @@
+.product-page{
+display:flex;
+justify-content:center;
+padding:40px;
+}
+
+.product-table{
+width:1000px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+th,td{
+border:1px solid #ddd;
+padding:10px;
+text-align:center;
+}
+
+.product-img{
+width:70px;
+height:70px;
+object-fit:cover;
+border-radius:6px;
+}
+
+.edit-btn{
+background:#3498db;
+color:white;
+border:none;
+padding:6px 12px;
+margin-right:5px;
+cursor:pointer;
+}
+
+.delete-btn{
+background:#e74c3c;
+color:white;
+border:none;
+padding:6px 12px;
+cursor:pointer;
+}
+
+.save-btn{
+background:#2ecc71;
+color:white;
+border:none;
+padding:6px 12px;
+cursor:pointer;
+}

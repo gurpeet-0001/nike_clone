@@ -1,0 +1,77 @@
+# ==========================
+# Dependencies
+# ==========================
+node_modules/
+BACK_END/node_modules/
+
+# ==========================
+# Environment Variables
+# ==========================
+.env
+.env.*
+BACK_END/.env
+BACK_END/.env.*
+
+!.env.example
+!BACK_END/.env.example
+
+# ==========================
+# Build Output
+# ==========================
+dist/
+build/
+BACK_END/dist/
+BACK_END/build/
+
+# ==========================
+# Logs
+# ==========================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ==========================
+# Coverage
+# ==========================
+coverage/
+.nyc_output/
+
+# ==========================
+# Cache
+# ==========================
+.vite/
+.cache/
+.eslintcache
+
+# ==========================
+# Runtime Files
+# ==========================
+*.pid
+*.seed
+*.pid.lock
+
+# ==========================
+# Uploads / Temp
+# ==========================
+BACK_END/uploads/
+BACK_END/temp/
+
+# ==========================
+# IDE
+# ==========================
+.vscode/
+.idea/
+
+# ==========================
+# OS Files
+# ==========================
+.DS_Store
+Thumbs.db
+
+# ==========================
+# Misc
+# ==========================
+*.swp
+*.swo
